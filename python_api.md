@@ -2,7 +2,7 @@
 
 Shuriken offers different functionalities from its library API in a Python API. For using the Python API we need to install Shuriken library in our system, once we have installed shuriken, we will be able to use the Python API.
 
-This API is still experimental, and there is not a script to install the Python library into the system, this is a work in progress.
+This API is still experimental, this is a work in progress.
 
 ## Installation of Shuriken
 
@@ -33,11 +33,25 @@ By default on Linux, shuriken library will be installed in `/usr/local/lib/libsh
 
 ## Installing Python library
 
-Not yet...
+In the path `Shuriken-Analyzer/shuriken/bindings/Python/` we have a `setup.py` that will allow you to install shuriken library in your system (currently only with support for Linux systems). The installer will compile and install `libshuriken.so` in your system, and then it will install the python package. For running the installer we will just move to the folder where the installer is and run `pip` tool:
+
+```console
+$ cd Shuriken-Analyzer/shuriken/bindings/Python/
+$ pip install .
+```
+
+Or if you want to see the installation process:
+
+```console
+$ pip install . --verbose
+```
+
+The installer will ask for our password to install `libshuriken` into the system, since we use a cmake installer.
+
 
 ## Using Python library
 
-Because no installer exists yet, we can move to the folder where the Python API is:
+If you have installed the library, you should be able to use the library from anywhere in your system, if not, you can move into the Python binding folder:
 
 ```bash
 $ cd Shuriken-Analyzer/shuriken/bindings/Python
